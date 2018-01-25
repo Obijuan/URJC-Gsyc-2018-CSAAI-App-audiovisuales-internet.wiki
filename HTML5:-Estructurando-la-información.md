@@ -7,7 +7,7 @@ El [lenguaje HTML](https://es.wikipedia.org/wiki/HTML) es la pieza clave de las 
 
 # Herramientas
 
-Los **documentos HTML** se escriben usando cualquier **editar de texto plano**. Nosotros utilizaremos el editor [Atom](https://atom.io/), que es **libre** y **multiplataforma**. Los ficheros HTML se visualizan utilizando cualquier navegador, por ejemplo [Firefox](https://www.mozilla.org/es-ES/firefox/)
+Los **documentos HTML** se escriben usando cualquier **editar de texto plano**. Nosotros utilizaremos el editor [Atom](https://atom.io/), que es **libre** y **multiplataforma**. Los ficheros HTML se visualizan utilizando cualquier **navegador**, por ejemplo [Firefox](https://www.mozilla.org/es-ES/firefox/)
 
 ## Editor Atom
 
