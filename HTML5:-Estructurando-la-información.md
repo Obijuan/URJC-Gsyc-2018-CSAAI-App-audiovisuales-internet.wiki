@@ -15,7 +15,7 @@ En los [laboratorios de Linux](https://labs.gsyc.urjc.es/) de la ETSIT de la [Un
 
 ### Arrancando Atom
 
-Este es el **aspecto del escritorio** de los ordenadores del laboratorio cuando todas las aplicaciones está minimizadas. Es un **Ubuntu 16.04.3 GNU/Linux**
+Este es el **aspecto del escritorio** de los ordenadores del laboratorio cuando todas las aplicaciones está minimizadas. Es un [Ubuntu 16.04.3](https://es.wikipedia.org/wiki/Ubuntu) GNU/Linux
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/pant-01.png)
 
