@@ -11,7 +11,7 @@ Los **documentos HTML** se escriben usando cualquier **editar de texto plano**. 
 
 ## Editor Atom
 
-En los [laboratorios de Linux](https://labs.gsyc.urjc.es/) de la ETSIT de la [Universidad Rey Juan Carlos](http://www.urjc.es/) ya está el Atom **instalado** con algunos **complementos** (plug-ins) disponibles. Si estás en otro ordenador, tendrás que instalarlo. Descárgalo desde [esta web](https://atom.io/) y sigue las **instrucciones**
+En los [laboratorios de Linux](https://labs.gsyc.urjc.es/) de la ETSIT de la [Universidad Rey Juan Carlos](http://www.urjc.es/) ya está el Atom **instalado** con algunos **complementos** (*plug-ins*) disponibles. Si estás en otro ordenador, tendrás que instalarlo. Descárgalo desde [esta web](https://atom.io/) y sigue las **instrucciones**
 
 ### Arrancando Atom
 
