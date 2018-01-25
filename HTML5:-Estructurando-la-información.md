@@ -11,5 +11,12 @@ El [lenguaje HTML](https://es.wikipedia.org/wiki/HTML) es la pieza clave de las 
 
 # Tutoriales del W3C
 
+# Autor
+
+# Licencia
+
+# Créditos
+
+* De W3C, CC BY 3.0, https://commons.wikimedia.org/w/index.php?curid=12736763
 
 TODO
