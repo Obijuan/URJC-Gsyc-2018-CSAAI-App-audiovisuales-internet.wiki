@@ -15,6 +15,14 @@ En los [laboratorios de Linux](https://labs.gsyc.urjc.es/) de la ETSIT de la [Un
 
 ### Arrancando Atom
 
+Este es el **aspecto del escritorio** de los ordenadores del laboratorio cuando todas las aplicaciones está minimizadas. Es un **Ubuntu 16.04.3 GNU/Linux**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/pant-01.png)
+
+El Atom se **arranca** pinchando en el icono verde de la izquierda, con el dibujo de una especie de átomo
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/pant-02.png)
+
 ### Instalando extensiones
 
 ### Abriendo el fichero html "hola mundo"
