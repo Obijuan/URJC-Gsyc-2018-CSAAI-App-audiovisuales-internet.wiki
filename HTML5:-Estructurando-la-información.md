@@ -3,7 +3,7 @@
 
 El [lenguaje HTML](https://es.wikipedia.org/wiki/HTML) es la pieza clave de las **páginas web**. Es un documento de texto plano que nos permite **estructurar** la información. Mostraremos las **herramientas** y daremos las pautas para comenzar a aprender **HTML5**, la última versión estandarizada por el [W3C](https://es.wikipedia.org/wiki/World_Wide_Web_Consortium)
 
-![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/HTML5_logo_and_wordmark.svg)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/html5-logo.png)
 
 # Herramientas
 
