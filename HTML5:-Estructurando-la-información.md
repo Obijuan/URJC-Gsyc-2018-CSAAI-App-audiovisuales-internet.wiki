@@ -17,6 +17,4 @@ El [lenguaje HTML](https://es.wikipedia.org/wiki/HTML) es la pieza clave de las 
 
 # Créditos
 
-* De W3C, CC BY 3.0, https://commons.wikimedia.org/w/index.php?curid=12736763
-
-TODO
+* **Logo de html5**: De W3C, CC BY 3.0, https://commons.wikimedia.org/w/index.php?curid=12736763
