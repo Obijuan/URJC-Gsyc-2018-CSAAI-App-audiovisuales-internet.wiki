@@ -42,6 +42,9 @@ Puede que algunas ya estén instaladas. Vamos a **comprobarlo** abriendo las **p
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/pant-05.png)
 
+Para ver los **paquetes** que están **instalados** le damos a la opción **Packages**. En la casilla donde pone **Installed Packages** escribimos **html**, para buscar qué paquetes hay instalados relacionados con **html**
+
+
 
 ### Abriendo el fichero html "hola mundo"
 
