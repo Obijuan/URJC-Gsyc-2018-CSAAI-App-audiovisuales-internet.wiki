@@ -48,6 +48,10 @@ Para ver los **paquetes** que están **instalados** le damos a la opción **Pack
 
 En este ejemplo hay dos paquetes instalados: *autocomplete-html* y *language-html*, pero nos falta el tercero: **atom-html-preview**. Vamos instalarlo. Nos vamos a las **preferencias** y le damos a la opción de **Install**. Ahí hacemos la búsqueda: "preview html" por ejemplo, y nos aparece el paquete. Pinchamos en el **botón de Install**
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/pant-07.gif)
+
+Repetir el proceso con las extensiones que no estén instaladas
+
 ### Abriendo el fichero html "hola mundo"
 
 ## Visualizando el documento en el navegador
