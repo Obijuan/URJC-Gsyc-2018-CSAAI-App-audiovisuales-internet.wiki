@@ -40,6 +40,7 @@ El editor Atom tiene multitud de **extensiones** (plug-ins) que nos hace la vida
 
 Puede que algunas ya estén instaladas. Vamos a **comprobarlo** abriendo las **preferencias del Atom**, en **Edit/Preferences**
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/pant-05.png)
 
 
 ### Abriendo el fichero html "hola mundo"
