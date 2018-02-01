@@ -33,6 +33,11 @@ En esta **animación** se muestra el proceso de arranque:
 
 ### Instalando extensiones
 
+El editor Atom tiene multitud de **extensiones** (plug-ins) que nos hace la vida más fácil. Algunas vienen ya instaladas y otras se instalan desde el propio editor. Utilizaremos **tres extensiones** para trabajar con **html**, que nos permitirán **visualizar** la página, **autocompletado** de etiquetas y **resaltado** de sintáxis:
+* **atom-html-preview**
+* autocomplete-html
+* language-html
+
 ### Abriendo el fichero html "hola mundo"
 
 ## Visualizando el documento en el navegador
