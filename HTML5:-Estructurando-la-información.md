@@ -23,7 +23,7 @@ El Atom se **arranca** pinchando en el icono verde de la izquierda, con el dibuj
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/pant-02.png)
 
-Si es la primera vez que lo abres, te aparecerán varias pestañas con información. Cierralas todas
+Si es la primera vez que lo abres, te aparecerán **varias pestañas** con información. **Cierralas** todas
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/pant-04.png)
 
