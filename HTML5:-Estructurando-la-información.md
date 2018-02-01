@@ -50,7 +50,7 @@ En este ejemplo hay dos paquetes instalados: *autocomplete-html* y *language-htm
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/pant-07.gif)
 
-Repetir el proceso con las extensiones que no estén instaladas
+**Repetir** el proceso con las extensiones que no estén instaladas
 
 ### Abriendo el fichero html "hola mundo"
 
