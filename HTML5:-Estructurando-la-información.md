@@ -27,6 +27,9 @@ Si es la primera vez que lo abres, te aparecerán varias pestañas con informaci
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/pant-04.png)
 
+En esta **animación** se muestra el proceso de arranque:
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/Pant-03.gif)
 
 ### Instalando extensiones
 
