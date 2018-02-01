@@ -44,7 +44,9 @@ Puede que algunas ya estén instaladas. Vamos a **comprobarlo** abriendo las **p
 
 Para ver los **paquetes** que están **instalados** le damos a la opción **Packages**. En la casilla donde pone **Installed Packages** escribimos **html**, para buscar qué paquetes hay instalados relacionados con **html**
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/pant-06.gif)
 
+En este ejemplo hay dos paquetes instalados: *autocomplete-html* y *language-html*, pero nos falta el tercero: **atom-html-preview**. Vamos instalarlo. Nos vamos a las **preferencias** y le damos a la opción de **Install**. Ahí hacemos la búsqueda: "preview html" por ejemplo, y nos aparece el paquete. Pinchamos en el **botón de Install**
 
 ### Abriendo el fichero html "hola mundo"
 
