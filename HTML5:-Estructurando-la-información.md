@@ -6,6 +6,9 @@
 * [Herramientas](#herramientas) 
   * [Editor Atom](#editor-atom)
     * [Arrancando Atom](#arrancando-atom)
+    * [Instalando extensiones](#instalando-extensiones)
+    * [Abriendo el fichero html "Hola Mundo"](#abriendo-el-fichero-html-hola-mundo)
+
 
 # Introducción
 
