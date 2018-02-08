@@ -73,6 +73,8 @@ Nos aparecerá una ventana para indicar el fichero. Buscamos **hola.html** y pic
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/Pant-09.gif)
 
+Se nos abrirá el fichero. Como tenemos las **extensiones instaladas**, veremos que las **etiquetas html** salen en un **color diferente**. Si movemos el **puntero del ratón** por la zona de la izquierda nos aparecerá una flecha para **desplegar** el contenido del **directorio** donde se encuentra **hola.html guardado**
+
 ## Visualizando el documento en el navegador
 
 # Nuestro primer documento
