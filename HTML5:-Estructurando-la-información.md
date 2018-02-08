@@ -83,6 +83,9 @@ Vamos a comprobar la **previsualización** de ficheros HTML. Nos vamos a la opci
 
 ## Visualizando el documento en el navegador
 
+Los **ficheros html** los escribimos con un **editar de texto**. Para visualizarlos, bien usamos el **previsualizador del Atom** o bien hacemos **doble click** directamente en el **fichero .html** desde el **navegador de archivo**: se nos abrirá automáticamente en el **navegador** y se renderizará el documento.
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/Pant-11.gif)
 
 
 # Nuestro primer documento
