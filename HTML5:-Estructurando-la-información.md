@@ -77,6 +77,8 @@ Se nos abrirá el fichero. Como tenemos las **extensiones instaladas**, veremos 
 
 Vamos a comprobar la **previsualización** de ficheros HTML. Nos vamos a la opción **Packages/Preview HTML/Enable Preview**. Aparece un **panel a la derecha** con el contenido del fichero **renderizado**, tal cual lo veríamos en una página web
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/blob/master/wiki/html5/Pant-10.gif)
+
 **¡Ya estamos listos para hacer documentos HTML!**
 
 ## Visualizando el documento en el navegador
