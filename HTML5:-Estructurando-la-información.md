@@ -2,7 +2,7 @@
 
 # Contenido
 
-* [Introducción](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/wiki/HTML5:-Estructurando-la-informaci%C3%B3n#introducci%C3%B3n)
+* [Introducción](#introducci%C3%B3n)
 
 # Introducción
 
