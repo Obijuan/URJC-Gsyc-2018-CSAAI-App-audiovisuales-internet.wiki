@@ -63,7 +63,7 @@ En este ejemplo hay dos paquetes instalados: *autocomplete-html* y *language-htm
 
 ### Abriendo el fichero html "hola mundo"
 
-Vamos a abrir nuestro primer ejemplo "Hola mundo" en html. Descargar este fichero: [hola.html](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/Download/hola.html)
+Vamos a abrir nuestro primer ejemplo "Hola mundo" en html, para comprobar que Atom y sus extensiones están funcionando correctamente. Descargar este fichero: [hola.html](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/Download/hola.html)
 
 ## Visualizando el documento en el navegador
 
