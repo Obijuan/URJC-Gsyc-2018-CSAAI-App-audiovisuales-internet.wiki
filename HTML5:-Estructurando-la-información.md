@@ -8,7 +8,7 @@
     * [Arrancando Atom](#arrancando-atom)
     * [Instalando extensiones](#instalando-extensiones)
     * [Abriendo el fichero html "Hola Mundo"](#abriendo-el-fichero-html-hola-mundo)
-
+  * [Visualizando el documento en el navegador](#visualizando-el-documento-en-el-navegador)
 
 # Introducción
 
@@ -82,6 +82,8 @@ Vamos a comprobar la **previsualización** de ficheros HTML. Nos vamos a la opci
 **¡Ya estamos listos para hacer documentos HTML!**
 
 ## Visualizando el documento en el navegador
+
+
 
 # Nuestro primer documento
 
