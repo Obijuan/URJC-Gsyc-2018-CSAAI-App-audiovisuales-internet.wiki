@@ -4,8 +4,8 @@
 
 * [Introducción](#introducci%C3%B3n)
 * [Herramientas](#herramientas) 
-* [Editor Atom](#editor-atom)
-
+  * [Editor Atom](#editor-atom)
+    * [Arrancando Atom](#arrancando-atom)
 
 # Introducción
 
