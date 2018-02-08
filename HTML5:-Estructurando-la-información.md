@@ -69,6 +69,10 @@ Lo abrimos desde **Atom** desde la opción **File/Open File**:
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/pant-08.png)
 
+Nos aparecerá una ventana para indicar el fichero. Buscamos **hola.html** y pichamos en **Abrir**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/Pant-09.gif)
+
 ## Visualizando el documento en el navegador
 
 # Nuestro primer documento
