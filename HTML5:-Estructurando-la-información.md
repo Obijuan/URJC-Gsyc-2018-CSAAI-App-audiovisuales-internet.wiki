@@ -9,6 +9,8 @@
     * [Instalando extensiones](#instalando-extensiones)
     * [Abriendo el fichero html "Hola Mundo"](#abriendo-el-fichero-html-hola-mundo)
   * [Visualizando el documento en el navegador](#visualizando-el-documento-en-el-navegador)
+* [Nuestro primer documento](#nuestro-primer-documento)
+
 
 # Introducción
 
