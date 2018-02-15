@@ -94,7 +94,11 @@ Los **ficheros html** los escribimos con un **editar de texto**. Para visualizar
 
 # Nuestro primer documento
 
-Vamos a crear nuestro primer **documento en html**. Lanzamos el Atom y le damos a la opción **File/New File**. A continuación bajamos a la **parte inferior** y seleccionamos el tipo de documento: **html**. Por defecto está "Plain text" (Texto plano). Si escribimos html en ese modo, no se realizará el resaltado de sintáxis ni tampoco la previsualización
+Vamos a crear nuestro primer **documento en html**. 
+
+## Escribiendo en HTML
+
+Lanzamos el Atom y le damos a la opción **File/New File**. A continuación bajamos a la **parte inferior** y seleccionamos el tipo de documento: **html**. Por defecto está "Plain text" (Texto plano). Si escribimos html en ese modo, no se realizará el resaltado de sintáxis ni tampoco la previsualización
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/Pant-12.gif)
 
