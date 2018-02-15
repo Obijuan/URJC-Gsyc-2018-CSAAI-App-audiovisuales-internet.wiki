@@ -126,12 +126,22 @@ El documento comienza por la etiqueta **\<!DOCTYPE html>**
 ```html
 <!DOCTYPE html>
 ```
-Es una etiqueta especial que indica que se trata de un documento de tipo **HTML5**. A continuación se escribe el contenido del documento delimitado por las etiquetas **\<html>** y **\</html>**
+Es una **etiqueta especial** que se pone sólo al principio, que indica que se trata de un documento de tipo **HTML5**. A continuación se escribe el contenido del documento delimitado por las etiquetas **\<html>** y **\</html>**
 
 ```html
 <html>
   contenido de mi documento html...
 </html>
+```
+
+El contenido se divido en dos partes. Por un lado tenemos la información que **queremos mostrar**, que denominamos **cuerpo** (*body*). Por otro lado está la **información sobre el propio documento**, que no se muestra al visualizarlo. Lo denominamos **cabeza** (*head*) 
+
+La cabeza está delimitada por las etiquetas **\<head>** y **<head>**
+
+```html
+<head>
+  Aquí va la cabeza del documento...
+</head>
 ```
 
 # Tutoriales del W3C
