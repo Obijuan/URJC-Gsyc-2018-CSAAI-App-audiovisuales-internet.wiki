@@ -116,6 +116,18 @@ Afortunadamente, las **extensiones** que hemos instalado nos van a facilitar muc
 
 Lo mismo ocurre para escribir el **encabezado inicial**. Al teclear **h1** y darle al **TAB** nos aparecen automáticamente las etiquetas de apertura y cierre. Y para escribir un párrafo, lo mismo, le damos a la **p**, sale el menú y pulsamos **TAB**. Luego rellenamos el párrafo
 
+## Entendiendo las etiquetas
+
+En HTML damos **estructura a los contenidos**. No nos interesa el estilo en el que se muestra en el navegador (los estilos se establecen con **CSS**, que veremos más adelante). Para estructura la información se utilizan **etiquetas**
+
+El documento comienza por la etiqueta **<!DOCTYPE html>**. Es una etiqueta especial que indica que se trata de un documento de tipo **HTML5**. A continuación se escribe el contenido del documento delimitado por las etiquetas **<html>** y **</html>**
+
+```html
+<html>
+  contenido de mi documento html...
+</html>
+```
+
 # Tutoriales del W3C
 
 # Autor
