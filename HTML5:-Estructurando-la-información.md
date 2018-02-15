@@ -95,6 +95,23 @@ Vamos a crear nuestro primer **documento en html**. Lanzamos el Atom y le damos 
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/Pant-12.gif)
 
+El ejemplo que vamos a probar es el **hola mundo** que hemos visto en el apartado anterior, pero lo vamos a escribir desde 0 en Atom. El **código** es:
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>ola k ase</title>
+  </head>
+  <body>
+     <h1>Ola k ase</h1>
+     <p>Páginas web o k ase</p>
+  </body>
+</html>
+```
+
+
 
 # Tutoriales del W3C
 
