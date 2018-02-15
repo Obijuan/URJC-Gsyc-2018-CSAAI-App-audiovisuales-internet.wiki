@@ -110,7 +110,9 @@ El ejemplo que vamos a probar es el **hola mundo** que hemos visto en el apartad
   </body>
 </html>
 ```
+Afortunadamente, las **extensiones** que hemos instalado nos van a facilitar mucho la vida y **NO** es necesario escribir todo el código. 
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/Pant-13.gif)
 
 
 # Tutoriales del W3C
