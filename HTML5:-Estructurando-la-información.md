@@ -121,7 +121,12 @@ Lo mismo ocurre para escribir el **encabezado inicial**. Al teclear **h1** y dar
 
 En HTML damos **estructura a los contenidos**. No nos interesa el estilo en el que se muestra en el navegador (los estilos se establecen con **CSS**, que veremos más adelante). Para estructura la información se utilizan **etiquetas**
 
-El documento comienza por la etiqueta **<!DOCTYPE html>**. Es una etiqueta especial que indica que se trata de un documento de tipo **HTML5**. A continuación se escribe el contenido del documento delimitado por las etiquetas **<html>** y **</html>**
+El documento comienza por la etiqueta **\<!DOCTYPE html>**
+
+```html
+<!DOCTYPE html>
+```
+Es una etiqueta especial que indica que se trata de un documento de tipo **HTML5**. A continuación se escribe el contenido del documento delimitado por las etiquetas **\<html>** y **\</html>**
 
 ```html
 <html>
