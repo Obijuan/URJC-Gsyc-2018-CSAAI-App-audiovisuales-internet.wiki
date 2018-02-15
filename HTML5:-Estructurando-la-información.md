@@ -136,13 +136,21 @@ Es una **etiqueta especial** que se pone sólo al principio, que indica que se t
 
 El contenido se divido en dos partes. Por un lado tenemos la información que **queremos mostrar**, que denominamos **cuerpo** (*body*). Por otro lado está la **información sobre el propio documento**, que no se muestra al visualizarlo. Lo denominamos **cabeza** (*head*) 
 
-La cabeza está delimitada por las etiquetas **\<head>** y **<head>**
+La cabeza está delimitada por las etiquetas **\<head>** y **\</head>**
 
 ```html
 <head>
   Aquí va la cabeza del documento...
 </head>
 ```
+
+Dentro de la cabeza se establece el **tipo de codificación** de los caracteres, como por ejemplo **utf-8**, para poder incluir la letra **ñ** o vocales con tildes: á,é, í, ó, ú
+
+```html
+<meta charset="utf-8">
+```
+
+TODO
 
 # Tutoriales del W3C
 
