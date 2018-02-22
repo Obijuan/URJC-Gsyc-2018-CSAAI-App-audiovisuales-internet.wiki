@@ -119,7 +119,7 @@ El ejemplo que vamos a probar es el **hola mundo** que hemos visto en el apartad
   </body>
 </html>
 ```
-Afortunadamente, las **extensiones** que hemos instalado nos van a facilitar mucho la vida y **NO** es necesario escribir todo el código. Atom tiene una cosa llamada fragmentos ([Snippets](http://flight-manual.atom.io/using-atom/sections/snippets/)) que se activan al escribir el comienzo de las etiquetas html. Por ejemplo, comenzamos escribiendo las **letras ht** (de ahtml) y automáticamente se nos despliega un menú con la etiqueta html. Si le damos a la tecla TAB (o pulsamos enter) nos aparecerá una plantilla del documento html, con el cursor situado en la etiqueta Title, listo para que lo escribamos. Luego le volvemos a dar al **TAB** y se nos coloca el cursor dentro del cuerpo (**NOTA**: cuando aparece una ventana inferior, la podemos desactivar con la tecla ESC)
+Afortunadamente, las **extensiones** que hemos instalado nos van a facilitar mucho la vida y **NO** es necesario escribir todo el código. Atom tiene una cosa llamada fragmentos ([Snippets](http://flight-manual.atom.io/using-atom/sections/snippets/)) que se activan al escribir el comienzo de las etiquetas html. Por ejemplo, comenzamos escribiendo las **letras ht** (de html) y automáticamente se nos despliega un menú con la etiqueta html. Si le damos a la tecla TAB (o pulsamos enter) nos aparecerá una plantilla del documento html, con el cursor situado en la etiqueta Title, listo para que lo escribamos. Luego le volvemos a dar al **TAB** y se nos coloca el cursor dentro del cuerpo (**NOTA**: cuando aparece una ventana inferior, la podemos desactivar con la tecla ESC)
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/Pant-13.gif)
 
