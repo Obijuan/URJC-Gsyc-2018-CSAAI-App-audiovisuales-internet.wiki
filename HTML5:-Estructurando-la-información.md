@@ -15,6 +15,7 @@
   * [Entendiendo las etiquetas](#entendiendo-las-etiquetas)
 * [Autor](#autor)
 * [Licencia](#licencia)
+* [Créditos](#cr%C3%A9ditos)
 * [Enlaces](#enlaces)
 
 # Introducción
