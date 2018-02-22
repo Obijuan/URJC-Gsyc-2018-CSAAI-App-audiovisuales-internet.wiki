@@ -152,7 +152,7 @@ Es una **etiqueta especial** que se pone sólo al **principio**, que indica que 
 </html>
 ```
 
-El contenido se divido en dos partes. Por un lado tenemos la información que **queremos mostrar**, que denominamos **cuerpo** (*body*). Por otro lado está la **información sobre el propio documento**, que no se muestra al visualizarlo. Lo denominamos **cabeza** (*head*) 
+El contenido se divide en dos partes. Por un lado tenemos la información que **queremos mostrar**, que denominamos **cuerpo** (*body*). Por otro lado está la **información sobre el propio documento**, que no se muestra al visualizarlo. Lo denominamos **cabeza** (*head*) 
 
 La **cabeza** está delimitada por las etiquetas **\<head>** y **\</head>**
 
