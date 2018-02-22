@@ -166,9 +166,9 @@ La cabeza es opcional. En este ejemplo establecemos el **tipo de codificación**
 ```html
 <meta charset="utf-8">
 ```
-También indicamos con las etiqueta **\<title>** y **\</title>** el **título del documento**, que el navegador lo usará para nombrear la pestaña
+También indicamos con las etiqueta **\<title>** y **\</title>** el **título del documento**, que el navegador lo usará para nombrar la pestaña
 
-screenshot
+![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/Pant-16.png)
 
 
 
