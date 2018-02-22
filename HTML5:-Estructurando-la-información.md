@@ -128,8 +128,11 @@ Lo mismo ocurre para escribir el **encabezado inicial**. Al teclear **h1** y dar
 
 Grabamos el documento dándole a **File/save** y abrimos la **previsualización html**, como ya hemos visto: opción **packages/preview HTML/enable preview**. Nos aparecerá una nueva pestaña con el renderizado del página html que estamos haciendo
 
-Screenshot
+![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/Pant-14.png)
 
+Una vez abierto, se nos **refrescará automáticamente** cada vez que hacemos algún **cambio en la página**
+
+(animación)
 
 ## Entendiendo las etiquetas
 
