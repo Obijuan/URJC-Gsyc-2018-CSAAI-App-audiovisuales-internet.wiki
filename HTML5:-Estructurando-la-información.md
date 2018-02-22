@@ -126,7 +126,7 @@ Lo mismo ocurre para escribir el **encabezado inicial**. Al teclear **h1** y dar
 
 ## Visualizando el documento
 
-Grabamos el documento dándole a xxxx y abrimos la previsualización, como ya hemos visto: menú xxxx. Nos aparecerá una nueva pestaña con el renderizado del página html que estamos haciendo
+Grabamos el documento dándole a **File/save** y abrimos la **previsualización html**, como ya hemos visto: opción **packages/preview HTML/enable preview**. Nos aparecerá una nueva pestaña con el renderizado del página html que estamos haciendo
 
 Screenshot
 
