@@ -126,9 +126,10 @@ Lo mismo ocurre para escribir el **encabezado inicial**. Al teclear **h1** y dar
 
 ## Visualizando el documento
 
-TODO
-* Grabar
-* Previsualizar
+Grabamos el documento dándole a xxxx y abrimos la previsualización, como ya hemos visto: menú xxxx. Nos aparecerá una nueva pestaña con el renderizado del página html que estamos haciendo
+
+Screenshot
+
 
 ## Entendiendo las etiquetas
 
