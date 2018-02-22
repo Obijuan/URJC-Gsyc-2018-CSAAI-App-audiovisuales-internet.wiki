@@ -161,7 +161,7 @@ La **cabeza** está delimitada por las etiquetas **\<head>** y **\</head>**
 </head>
 ```
 
-La cabeza es opcional. En este ejemplo establecemos el **tipo de codificación** de los caracteres a **utf-8**, para poder incluir la letra **ñ** o vocales con tildes: á,é, í, ó, ú
+La cabeza es **opcional**. En este ejemplo establecemos el **tipo de codificación** de los caracteres a **utf-8**, para poder incluir la letra **ñ** o vocales con tildes: á,é, í, ó, ú
 
 ```html
 <meta charset="utf-8">
@@ -170,7 +170,9 @@ También indicamos con las etiqueta **\<title>** y **\</title>** el **título de
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/Pant-16.png)
 
+Dentro del cuerpo colocamos toda la información que queremos que aparezca en la página, de manera estructurada. Para el **encabezamiento principal** usamos las etiquetas **\<h1>** y **\</h1>**. Para los encabezados secundarios usamos las etiquetas **\<h2>** hasta **\<h6>**
 
+Cada **párrafo del texto** lo incluimos entre las etiquetas **\<p>** y **\</p>**
 
 # Tutoriales del W3C
 
