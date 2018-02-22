@@ -174,7 +174,11 @@ Dentro del cuerpo colocamos toda la información que queremos que aparezca en la
 
 Cada **párrafo del texto** lo incluimos entre las etiquetas **\<p>** y **\</p>**
 
+Existen muchas más etiquetas. En este apartado sólo se ha hablado de las que hemos usado en nuestro "hola mundo"
+
 # Tutoriales del W3C
+
+Para **aprender más** sobre HTML y familiarizarse con las diferentes etiquetas, es muy recomendable utilizar [este tutorial de HTML del W3shool](https://www.w3schools.com/html/default.asp), creado por el W3C. Está en inglés, pero es muy didáctico y sencillo, con muchísimos ejercicios para practicar
 
 # Autor
 
