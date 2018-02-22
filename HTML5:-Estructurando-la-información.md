@@ -132,7 +132,7 @@ Grabamos el documento dándole a **File/save** y abrimos la **previsualización 
 
 Una vez abierto, se nos **refrescará automáticamente** cada vez que hacemos algún **cambio en la página**
 
-(animación)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/raw/master/wiki/html5/Pant-15.gif)
 
 ## Entendiendo las etiquetas
 
@@ -143,7 +143,7 @@ El documento comienza por la etiqueta **\<!DOCTYPE html>**
 ```html
 <!DOCTYPE html>
 ```
-Es una **etiqueta especial** que se pone sólo al principio, que indica que se trata de un documento de tipo **HTML5**. A continuación se escribe el contenido del documento delimitado por las etiquetas **\<html>** y **\</html>**
+Es una **etiqueta especial** que se pone sólo al **principio**, que indica que se trata de un documento de tipo **HTML5**. A continuación se escribe el contenido del documento delimitado por las etiquetas **\<html>** y **\</html>**
 
 ```html
 <html>
@@ -161,13 +161,16 @@ La **cabeza** está delimitada por las etiquetas **\<head>** y **\</head>**
 </head>
 ```
 
-Dentro de la cabeza se establece el **tipo de codificación** de los caracteres, como por ejemplo **utf-8**, para poder incluir la letra **ñ** o vocales con tildes: á,é, í, ó, ú
+La cabeza es opcional. En este ejemplo establecemos el **tipo de codificación** de los caracteres a **utf-8**, para poder incluir la letra **ñ** o vocales con tildes: á,é, í, ó, ú
 
 ```html
 <meta charset="utf-8">
 ```
+También indicamos con las etiqueta **\<title>** y **\</title>** el **título del documento**, que el navegador lo usará para nombrear la pestaña
 
-TODO
+screenshot
+
+
 
 # Tutoriales del W3C
 
