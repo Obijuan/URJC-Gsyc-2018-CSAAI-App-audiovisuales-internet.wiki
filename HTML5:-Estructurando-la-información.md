@@ -13,7 +13,9 @@
   * [Escribiendo en HTML](#escribiendo-en-html)
   * [Visualizando el HTML en ATOM](#visualizando-el-documento)
   * [Entendiendo las etiquetas](#entendiendo-las-etiquetas)
-
+* [Autor](#autor)
+* [Licencia](#licencia)
+* [Enlaces](#enlaces)
 
 # Introducción
 
